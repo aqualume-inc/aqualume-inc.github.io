@@ -1,1 +1,1 @@
-{"checked_at":"2026-12-23T11:39:45.150226+00:00","refreshed":true,"using_previous":false,"data_generated_at":"2026-12-23T11:39:45.150226+00:00","count":2306,"errors":["https://overpass-api.de/api/interpreter attempt 1: HTTPError: HTTP Error 502: Bad Gateway","https://overpass.kumi.systems/api/interpreter attempt 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"]}
+{"checked_at":"2026-12-24T11:42:41.940632+00:00","refreshed":true,"using_previous":false,"data_generated_at":"2026-12-24T11:42:41.940632+00:00","count":2306,"errors":[]}
